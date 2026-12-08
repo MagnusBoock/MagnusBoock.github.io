@@ -24,7 +24,7 @@ cv:
         courses: "Research area: Offline Distributional Reinforcement Learning with PAC-Bayesian methods"
         highlights:
           - "Supervised by Prof. Melih Kandemir."
-          - "Preprint: Hitting Time Isomorphism for Multi-Stage Planning with Foundation Policies (arXiv:2605.06470) — a new theoretical framework and algorithm for long-horizon offline RL planning, proposing an operator-theoretic framework that learns asymmetric, triangle-inequality-satisfying state representations from hitting-time observations, used to develop Isomorphic Embedding Learning (IEL), a foundation policy algorithm achieving state-of-the-art results on long-horizon navigation benchmarks via directed graph-based planning."
+          - "NeurIPS 2026: Hitting Time Isomorphism for Multi-Stage Planning with Foundation Policies (preprint at arXiv:2605.06470; final version available at or after the conference) —a new theoretical framework and algorithm for long-horizon offline RL planning, proposing an operator-theoretic framework that learns asymmetric, triangle-inequality-satisfying state representations from hitting-time observations, used to develop Isomorphic Embedding Learning (IEL), a foundation policy algorithm achieving state-of-the-art results on long-horizon navigation benchmarks via directed graph-based planning."
           - "RLSS 2026: Selected attendee, Reinforcement Learning Summer School, Milan — competitive admission, lectures from leading RL researchers."
 
       - institution: University of Southern Denmark
@@ -76,7 +76,7 @@ cv:
         location: Odense, Denmark
         start_date: 2021-09
         highlights:
-          - Introduction to Computer Science, Algorithms and Data Structures, Networks and Cybersecurity, and Reinforcement Learning.
+          - Introduction to Computer Science, Algorithms and Data Structures, Networks and Cybersecurity, Machine Learning, and Reinforcement Learning.
 
     Skills:
       - name: Research Areas
