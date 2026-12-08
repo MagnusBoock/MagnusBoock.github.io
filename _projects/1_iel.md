@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Hitting Time Isomorphism for Multi-Stage Planning
+title: Hitting Time Isomorphism for Multi-Stage Planning with Foundation Policies
 description: An operator-theoretic framework for offline RL, and Isomorphic Embedding Learning (IEL)
 importance: 1
 related_publications: true
