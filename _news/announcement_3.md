@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-My first first-authored paper, [Hitting Time Isomorphism for Multi-Stage Planning with Foundation Policies](https://arxiv.org/abs/2605.06470) ([IEL]({{ '/projects/1_iel/' | relative_url }})), has been accepted at NeurIPS 2026!
+My first paper as first author, [Hitting Time Isomorphism for Multi-Stage Planning with Foundation Policies](https://arxiv.org/abs/2605.06470) ([IEL]({{ '/projects/1_iel/' | relative_url }})), has been accepted at NeurIPS 2026!
