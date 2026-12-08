@@ -7,7 +7,9 @@ related_publications: true
 ---
 
 **Thesis:** Artificial Data Generation of Spatial Transcriptomics with Reinforcement Learning
+
 **Author:** Magnus Victor Boock — Master Thesis in Computer Science, University of Southern Denmark (June 2025)
+
 **Supervisors:** Richard Röttger, Melih Kandemir
 
 ## Introduction
